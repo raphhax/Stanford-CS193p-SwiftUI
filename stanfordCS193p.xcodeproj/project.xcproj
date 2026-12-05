@@ -12,6 +12,8 @@
   },
   "files": [
     { "kind": "folder", "path": "stanfordCS193p", "target-membership": [ "stanfordCS193p" ] },
+    { "path": ".gitignore", "target-membership": [ "stanfordCS193p/resources" ] },
+    { "path": "README.md", "target-membership": [ "stanfordCS193p/resources" ] },
     {
       "kind": "group",
       "name": "Products",

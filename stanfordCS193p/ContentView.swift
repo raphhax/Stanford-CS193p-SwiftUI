@@ -3,9 +3,14 @@ import Playgrounds
 
 struct ContentView: View {
     var body: some View {
-        Text("Hello, world! This is CS193p of Stanford")
-            .padding()
+        VStack(alignment: .trailing, spacing:1){
+            Text("Hello, world! This is CS193p of Stanford")
+                .padding()
+            Circle().colorMultiply(Color.blue)
+            Rectangle().colorMultiply(Color.red).opacity(0.5)
+        }
     }
+    
 }
 
 #Preview {
